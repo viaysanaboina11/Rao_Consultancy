@@ -1,0 +1,93 @@
+ .applybtn {
+      display: inline-block;
+       height: 50px;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #003566;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      width: 300px;
+      transition: 0.3s;
+    }
+    .applybtn:hover{
+  background-color:  #e19353;
+    }
+
+    .inputApply {
+      padding: 20px;
+      border: none;
+      border-radius: 5px;
+      width: 300px;
+      background-color: rgb(204, 204, 204);
+      color: rgb(87, 85, 85);
+    }
+    .text {
+       background-color: rgb(210, 209, 209);
+  width: 300px;
+  height: 80px;
+  border-radius: 3px;
+  border: none;
+  color: rgb(87, 85, 85);
+  margin-top: 5px;
+  padding: 5px;
+    }
+    .labelApply {
+      margin-right: 390px;
+      float: left;
+    }
+    .error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+.applyForm{
+ display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+/* ----------------------------- */
+/* RESPONSIVE DESIGN */
+/* ----------------------------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .applyForm form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .labelApply {
+    font-size: 15px;
+  }
+
+  .apply-btn {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .applyForm form {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .labelApply {
+    font-size: 14px;
+  }
+
+  .inputApply,
+  textarea {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  .apply-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+     

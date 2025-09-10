@@ -1,0 +1,359 @@
+{
+     "data" : [
+  {
+    "id" : 1,
+    "title" : "Software Developer",
+    "companey" : "TCS",
+    "Location" : "Hyderabad",
+    "Experience" : "1yr"
+  } ,
+  {
+    "id" : 2,
+    "title" : "NON-IT",
+    "companey" : "SreRam",
+    "Location" : "Chennai",
+    "Experience" : "5yr"
+
+  } ,
+  {
+    "id" : 3,
+    "title" : "Tester",
+    "companey" : "INFOSYS",
+    "Location" : "Andhra Pradhesh",
+    "Experience" : "2yr"
+  } ,
+  {
+    "id" : 4,
+    "title" : "HR",
+    "companey" : "AMAZON",
+    "Location" : "Amalapuram",
+    "Experience" : "2yr"
+  },{
+    "id" : 5,
+    "title" : "Business Developer",
+    "companey" : "Benguluru",
+    "Location" : "ap",
+    "Experience" : "2yr"
+  },{
+    "id" : 6,
+    "title" : "Marketing Manager",
+    "companey" : "MICROSOFT",
+    "Location" : "Amarica",
+    "Experience" : "2yr"
+  }
+],
+  "Availablejobs": [
+    {
+      "id": 1,
+      "title": "UI/UX Designer",
+      "companey": "Adobe",
+      "Location": "Pune",
+      "Experience": "3yr"
+    },
+    {
+      "id": 2,
+      "title": "Cloud Engineer",
+      "companey": "Google",
+      "Location": "Bengaluru",
+      "Experience": "4yr"
+    },
+    {
+      "id": 3,
+      "title": "Data Scientist",
+      "companey": "IBM",
+      "Location": "Mumbai",
+      "Experience": "2yr"
+    },
+    {
+      "id": 4,
+      "title": "Cyber Security Analyst",
+      "companey": "Cisco",
+      "Location": "Delhi",
+      "Experience": "5yr"
+    },
+    {
+      "id": 5,
+      "title": "DevOps Engineer",
+      "companey": "Capgemini",
+      "Location": "Hyderabad",
+      "Experience": "3yr"
+    },
+    {
+      "id": 6,
+      "title": "Full Stack Developer",
+      "companey": "Wipro",
+      "Location": "Chennai",
+      "Experience": "2yr"
+    },
+    {
+      "id": 7,
+      "title": "AI Engineer",
+      "companey": "NVIDIA",
+      "Location": "Bengaluru",
+      "Experience": "6yr"
+    },
+    {
+      "id": 8,
+      "title": "Product Manager",
+      "companey": "Flipkart",
+      "Location": "Hyderabad",
+      "Experience": "4yr"
+    },
+    {
+      "id": 9,
+      "title": "System Administrator",
+      "companey": "Dell",
+      "Location": "Noida",
+      "Experience": "3yr"
+    },
+    {
+      "id": 10,
+      "title": "Network Engineer",
+      "companey": "HP",
+      "Location": "Kolkata",
+      "Experience": "2yr"
+    },
+    {
+    "id" : 11,
+    "title" : "Tester",
+    "companey" : "INFOSYS",
+    "Location" : "Andhra Pradhesh",
+    "Experience" : "2yr"
+  } ,
+  {
+    "id" : 12,
+    "title" : "HR",
+    "companey" : "AMAZON",
+    "Location" : "Amalapuram",
+    "Experience" : "2yr"
+  },{
+    "id" : 13,
+    "title" : "Business Developer",
+    "companey" : "Benguluru",
+    "Location" : "ap",
+    "Experience" : "2yr"
+  },{
+    "id" : 14,
+    "title" : "Marketing Manager",
+    "companey" : "MICROSOFT",
+    "Location" : "Amarica",
+    "Experience" : "2yr"
+  }
+  ],
+
+  "JobHolder" :[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "company": "TCS",
+    "role": "Software Engineer",
+    "image": "/images/vijay.jpg",
+    "feedback": "Thanks to Rao Job Consultancy, I landed my first IT job at TCS!"
+  },
+  {
+    "id": 2,
+    "name": "Priya Verma",
+    "company": "Infosys",
+    "role": "Data Analyst",
+    "image": "/images/tomcruise.jpg",
+    "feedback": "The consultancy guided me throughout the hiring process. I'm grateful!"
+  },
+  {
+    "id": 3,
+    "name": "Amit Kumar",
+    "company": "Amazon",
+    "role": "Cloud Engineer",
+    "image": "/images/vishnu.jpg",
+    "feedback": "I never thought I could crack Amazon, but Rao Job Consultancy made it possible."
+  },
+   {
+    "id": 4,
+    "name": "Sarella Sudheer",
+    "company": "Microsoft",
+    "role": "CEO/HR",
+    "image": "/images/youtube model.png",
+    "feedback": "Thanks to Rao Job Consultancy, I landed my first IT job at TCS!"
+  }
+],
+"Software" :[
+    {
+      "id": 1,
+      "title": "Software Developer",
+      "company": "TCS",
+      "location": "Hyderabad",
+      "experience": "1yr"
+    },
+    {
+      "id": 2,
+      "title": "Tester",
+      "company": "Infosys",
+      "location": "Andhra Pradesh",
+      "experience": "2yr"
+    },
+    {
+      "id": 3,
+      "title": "Cloud Engineer",
+      "company": "Amazon",
+      "location": "Bengaluru",
+      "experience": "3yr"
+    },
+    {
+      "id": 4,
+      "title": "Frontend Developer",
+      "company": "Wipro",
+      "location": "Pune",
+      "experience": "2yr"
+    }
+  ],
+  "Banking":[
+    {
+      "id": 1,
+      "title": "Bank Officer",
+      "company": "SBI",
+      "location": "Mumbai",
+      "experience": "2yr"
+    },
+    {
+      "id": 2,
+      "title": "Financial Analyst",
+      "company": "HDFC Bank",
+      "location": "Delhi",
+      "experience": "3yr"
+    },
+    {
+      "id": 3,
+      "title": "Credit Manager",
+      "company": "ICICI Bank",
+      "location": "Hyderabad",
+      "experience": "4yr"
+    },
+    {
+      "id": 4,
+      "title": "Loan Officer",
+      "company": "Axis Bank",
+      "location": "Chennai",
+      "experience": "2yr"
+    }
+  ],
+  "Marketing":[
+    {
+      "id": 1,
+      "title": "Marketing Manager",
+      "company": "Amazon",
+      "location": "Bengaluru",
+      "experience": "3yr"
+    },
+    {
+      "id": 2,
+      "title": "Digital Marketing Executive",
+      "company": "Flipkart",
+      "location": "Hyderabad",
+      "experience": "2yr"
+    },
+    {
+      "id": 3,
+      "title": "SEO Specialist",
+      "company": "Zomato",
+      "location": "Gurgaon",
+      "experience": "1yr"
+    },
+    {
+      "id": 4,
+      "title": "Brand Manager",
+      "company": "PepsiCo",
+      "location": "Mumbai",
+      "experience": "4yr"
+    }
+  ],
+  "Healthcare":[
+    {
+      "id": 1,
+      "title": "Nurse",
+      "company": "Apollo Hospitals",
+      "location": "Chennai",
+      "experience": "2yr"
+    },
+    {
+      "id": 2,
+      "title": "Medical Assistant",
+      "company": "Fortis Healthcare",
+      "location": "Delhi",
+      "experience": "1yr"
+    },
+    {
+      "id": 3,
+      "title": "Pharmacist",
+      "company": "MedPlus",
+      "location": "Hyderabad",
+      "experience": "3yr"
+    },
+    {
+      "id": 4,
+      "title": "Lab Technician",
+      "company": "Yashoda Hospitals",
+      "location": "Secunderabad",
+      "experience": "2yr"
+    }
+  ],
+  "Education": [
+    {
+      "id": 1,
+      "title": "School Teacher",
+      "company": "Delhi Public School",
+      "location": "Delhi",
+      "experience": "3yr"
+    },
+    {
+      "id": 2,
+      "title": "College Lecturer",
+      "company": "Osmania University",
+      "location": "Hyderabad",
+      "experience": "4yr"
+    },
+    {
+      "id": 3,
+      "title": "Education Counselor",
+      "company": "Byju's",
+      "location": "Bengaluru",
+      "experience": "2yr"
+    },
+    {
+      "id": 4,
+      "title": "Research Assistant",
+      "company": "IIT Bombay",
+      "location": "Mumbai",
+      "experience": "1yr"
+    }
+  ],
+  "Engineering":[
+    {
+      "id": 1,
+      "title": "Civil Engineer",
+      "company": "L&T",
+      "location": "Chennai",
+      "experience": "3yr"
+    },
+    {
+      "id": 2,
+      "title": "Mechanical Engineer",
+      "company": "Tata Motors",
+      "location": "Pune",
+      "experience": "2yr"
+    },
+    {
+      "id": 3,
+      "title": "Electrical Engineer",
+      "company": "Siemens",
+      "location": "Gurgaon",
+      "experience": "4yr"
+    },
+    {
+      "id": 4,
+      "title": "Software Engineer",
+      "company": "Infosys",
+      "location": "Hyderabad",
+      "experience": "2yr"
+    }
+  ]
+
+}

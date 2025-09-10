@@ -1,0 +1,183 @@
+.contact-page {
+    /* border: 2px solid; */
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+  display: flex;
+  align-content: center;
+  justify-content: space-evenly;
+
+}
+
+.heading {
+  text-align: center;
+  color:  #003566;
+  margin-top: 20px;
+}
+
+.combiner {
+  display: flex;
+  gap: 80px;
+  margin-top: 30px;
+}
+
+.container {
+
+  margin-top: 20px;
+   display: flex;
+   flex-direction: column;
+
+   /* align-items: center; */
+}
+
+.address {
+  color: #003566;
+  font-weight: bold;
+  margin-bottom: 10px;
+  padding: 10px 20px;
+  gap: 10px;
+  /* border: 2px solid; */
+
+}
+
+.frm {
+    
+  margin: 20px 0px 0px 5px ;
+padding: 10px 20px;
+  /* border: 2px solid; */
+}
+
+label {
+  font-size: larger;
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+   background-color: rgb(204, 204, 204);
+      color: rgb(87, 85, 85);
+  border: #003566 1px solid;
+  width: 300px;
+  height: 35px;
+  border-radius: 3px;
+  border: none;
+  margin-top: 5px;
+  padding: 5px;
+}
+
+.textarea {
+  background-color: rgb(204, 204, 204);
+      color: rgb(87, 85, 85);
+  width: 300px;
+  height: 80px;
+  border-radius: 3px;
+  border: none;
+ 
+  margin-top: 5px;
+  padding: 5px;
+}
+
+.submit {
+    margin-top: 20px;
+  width: 300px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: #003566;
+  border: none;
+  color: aliceblue;
+  font-size: large;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit:hover {
+  color: black;
+  background-color:  #e19353;
+}
+
+#error-fname,
+#error-email {
+  color: red;
+  font-size: 14px;
+  margin-top: 2px;
+  margin-bottom: 10px;
+}
+
+.map-container {
+  margin-top: 20px;
+}
+
+#map {
+  height: 500px;
+  width:100%;
+  border-radius: 8px;
+  border: 3px solid #ccc;
+
+}
+
+/* 📱 Mobile Devices */
+@media (max-width: 600px) {
+  .combiner {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .container,
+  .map-container {
+    width: 400px;
+    text-align: center;
+  }
+
+  input,
+  .textarea,
+  .submit {
+    width: 90%;
+  }
+
+  #map {
+    width: 90%;
+    height: 300px;
+  }
+}
+
+
+/* 📱 Tablets (600px - 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  .combiner {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+
+  input,
+  .textarea,
+  .submit {
+    width: 80%;
+  }
+
+  #map {
+    width: 80%;
+    height: 350px;
+  }
+}
+
+/* 💻 Large Screens (above 900px) */
+
+@media (min-width: 901px) {
+  .combiner {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  input,
+  .textarea,
+  .submit {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  #map {
+    width: 400px;
+    max-width: 500px;
+  }
+}
